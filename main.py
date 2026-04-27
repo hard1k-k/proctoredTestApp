@@ -31,8 +31,8 @@ SMTP_CONFIG = {
     "host": "smtp.gmail.com",
     "port": 587,
     "sender_email": "testalerts1705@gmail.com",
-    "sender_password": "gcbi pqid ollk ykyb",
-    "receiver_email": "hardikkathuria837@gmail.com",
+    "sender_password": "",
+    "receiver_email": "@gmail.com",
 }
 
 BASE_DIR = Path(__file__).resolve().parent
